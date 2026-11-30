@@ -833,19 +833,18 @@
     "attempts": 0,
     "verification": {
       "verdict": "OK",
-      "sha256": "1313a564a63b0cdba543c0aa81b891ed268a537f23486b43aa85919f46bb2050",
-      "date": "2026-11-28T16:29:03Z",
+      "sha256": "00c660c87bb9b90396afd39ed0d87cfdc2502064dfddff55a71441717fb8f1a2",
+      "date": "2026-11-30T20:35:08Z",
       "outil": "verification_publication.py",
       "preuves": {
-        "specs": "1080x1920, 30 fps, 67.6s, 45.8 Mo",
-        "audio": "volume moyen -19.1 dB ; ressemblance avec la source 0.18 ; contenu sonore : Une femme parle de la preparation d un plat de boeuf.",
+        "specs": "1080x1920, 30 fps, 64.6s, 44.3 Mo",
+        "audio": "volume moyen -18.4 dB ; ressemblance avec la source 0.14 ; contenu sonore : Une femme parle de la recette de bœuf de son mari.",
         "visuel": "profil lovekitchen : OK",
-        "contenu": "contenu vu : Preparation de rigatoni au boeuf cajun et sauce cremeuse parmesan par une femme. | aliments : ['boeuf', 'rigatoni', 'epices cajun', 'creme', 'parmesan', 'huile'] | preparation : True",
+        "contenu": "contenu vu : Preparation de rigatoni au boeuf cajun avec sauce crmeuse et parmesan. | aliments : ['boeuf', 'rigatoni', 'creme', 'epices', 'parmesan', 'ail'] | preparation : True",
         "outro": "ecart d'empreinte avec l'outro 0/64",
-        "doublon": "sha256 1313a564a63b ; empreinte visuelle : plus proche 1.000"
+        "doublon": "sha256 00c660c87bb9 ; empreinte visuelle : plus proche 1.000"
       }
     },
-    "error": "montage automatique (beta) : a valider a la main avant toute sortie, consigne du 2026-09-12",
-    "maj": "2026-11-28T16:44:00Z"
+    "error": "montage automatique (beta) : a valider a la main avant toute sortie, consigne du 2026-09-12"
   }
 ]
