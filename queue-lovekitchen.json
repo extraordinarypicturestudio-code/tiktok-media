@@ -832,16 +832,16 @@
     "attempts": 0,
     "verification": {
       "verdict": "OK",
-      "sha256": "21b04fdea70ad62de010d6d9fd400d7c0eff1137b732bb35a422b85530e8c918",
-      "date": "2026-12-02T05:06:24Z",
+      "sha256": "c858cf28545f18cdb16c7f743f76032b8ff26b8a0c8074843aa976eeb9c2d32c",
+      "date": "2026-12-03T09:31:51Z",
       "outil": "verification_publication.py",
       "preuves": {
-        "specs": "1080x1920, 30 fps, 65.5s, 44.6 Mo",
-        "audio": "volume moyen -19.6 dB ; ressemblance avec la source 0.20 ; contenu sonore : Une femme parle de sa recette de macaroni au four.",
+        "specs": "1080x1920, 30 fps, 64.6s, 44.1 Mo",
+        "audio": "volume moyen -19.3 dB ; ressemblance avec la source 0.18 ; contenu sonore : Une femme parle de macarons au fromage pendant qu'on ecoute.",
         "visuel": "profil lovekitchen : OK",
-        "contenu": "contenu vu : Preparation d'un gratin de macaroni au fromage dans une cuisine. | aliments : ['macaroni', 'beurre', 'fromage', 'epices', 'creme'] | preparation : True",
+        "contenu": "contenu vu : Preparation d'un mac and cheese dans une cuisine avec une femme. | aliments : ['macaroni', 'beurre', 'fromage cheddar', 'lait', 'paprika', 'epices'] | preparation : True",
         "outro": "ecart d'empreinte avec l'outro 0/64",
-        "doublon": "sha256 21b04fdea70a ; empreinte visuelle : plus proche 1.000"
+        "doublon": "sha256 c858cf28545f ; empreinte visuelle : plus proche 1.000"
       }
     },
     "error": "montage automatique (beta) : a valider a la main avant toute sortie, consigne du 2026-09-12"
