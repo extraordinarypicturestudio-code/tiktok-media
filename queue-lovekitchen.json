@@ -809,16 +809,16 @@
     "attempts": 0,
     "verification": {
       "verdict": "OK",
-      "sha256": "00c660c87bb9b90396afd39ed0d87cfdc2502064dfddff55a71441717fb8f1a2",
-      "date": "2026-11-30T20:35:08Z",
+      "sha256": "28afaf51e108a08e526b554d79338e80dd2fa2959d0d6d714e624c6ae26ba471",
+      "date": "2026-12-12T00:53:18Z",
       "outil": "verification_publication.py",
       "preuves": {
-        "specs": "1080x1920, 30 fps, 64.6s, 44.3 Mo",
-        "audio": "volume moyen -18.4 dB ; ressemblance avec la source 0.14 ; contenu sonore : Une femme parle de la recette de bœuf de son mari.",
+        "specs": "1080x1920, 30 fps, 68.2s, 46.0 Mo",
+        "audio": "volume moyen -19.5 dB ; ressemblance avec la source 0.14 ; contenu sonore : Une femme parle de la preparation d un plat de bœuf.",
         "visuel": "profil lovekitchen : OK",
-        "contenu": "contenu vu : Preparation de rigatoni au boeuf cajun avec sauce crmeuse et parmesan. | aliments : ['boeuf', 'rigatoni', 'creme', 'epices', 'parmesan', 'ail'] | preparation : True",
+        "contenu": "contenu vu : Preparation de rigatoni au bœuf cajun et sauce cremeuse dans une poele. | aliments : ['pates', 'rigatoni', 'viande de bœuf', 'epices', 'creme', 'parmesan', 'persil'] | preparation : True",
         "outro": "ecart d'empreinte avec l'outro 0/64",
-        "doublon": "sha256 00c660c87bb9 ; empreinte visuelle : plus proche 1.000"
+        "doublon": "sha256 28afaf51e108 ; empreinte visuelle : plus proche 1.000"
       }
     },
     "error": "montage automatique (beta) : a valider a la main avant toute sortie, consigne du 2026-09-12"
@@ -832,16 +832,16 @@
     "attempts": 0,
     "verification": {
       "verdict": "OK",
-      "sha256": "32af22bced71488f1bc0ee90301949e95202092b810060e90869368ea41e11c5",
-      "date": "2026-12-11T00:44:02Z",
+      "sha256": "7b29cd2a00a26b66d3bfa68ec83c938bf3cee4af122417199ecd07b055d996ea",
+      "date": "2026-12-12T01:00:52Z",
       "outil": "verification_publication.py",
       "preuves": {
-        "specs": "1080x1920, 30 fps, 64.1s, 43.9 Mo",
-        "audio": "volume moyen -19.2 dB ; ressemblance avec la source 0.17 ; contenu sonore : Une personne raconte l'histoire d'une recette de macaroni.",
+        "specs": "1080x1920, 30 fps, 64.5s, 44.0 Mo",
+        "audio": "volume moyen -19.8 dB ; ressemblance avec la source 0.14 ; contenu sonore : Une femme parle de la recette de macaroni au fromage.",
         "visuel": "profil lovekitchen : OK",
-        "contenu": "contenu vu : Preparation d'un gratin de macaroni au fromage (mac and cheese) avec ajout de beurre, epices, creme et fromage. | aliments : ['macaroni', 'fromage', 'beurre', 'creme', 'epices', 'paprika'] | preparation : True",
+        "contenu": "contenu vu : Preparation d'un mac and cheese au four dans un plat en aluminium | aliments : ['macaroni', 'beurre', 'epices', 'fromage cheddar', 'creme'] | preparation : True",
         "outro": "ecart d'empreinte avec l'outro 0/64",
-        "doublon": "sha256 32af22bced71 ; empreinte visuelle : plus proche 1.000"
+        "doublon": "sha256 7b29cd2a00a2 ; empreinte visuelle : plus proche 1.000"
       }
     },
     "error": "montage automatique (beta) : a valider a la main avant toute sortie, consigne du 2026-09-12"
