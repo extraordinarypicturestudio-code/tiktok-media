@@ -778,29 +778,6 @@
     "publishedAt": "2026-09-21T19:31:31.696Z"
   },
   {
-    "id": "60-patescrevettes",
-    "url": "https://raw.githubusercontent.com/extraordinarypicturestudio-code/tiktok-media/main/clips-lovekitchen/60-patescrevettes.mp4",
-    "caption": "Mon mari m'avait dit que les crevettes, c'était bon pour les vacances 🍤🍋\n\n#crevettes #patesauxcrevettes #tomatescerises #citronvert #dinerrapide #cuisinemaison #storytime #pourtoi",
-    "status": "on_hold",
-    "controle_visuel": true,
-    "attempts": 0,
-    "verification": {
-      "verdict": "OK",
-      "sha256": "4f435df7868bed58ecb6cd7ec6f7b9aeae32cde7391594a87a66ff50717a292a",
-      "date": "2026-11-19T17:08:59Z",
-      "outil": "verification_publication.py",
-      "preuves": {
-        "specs": "1080x1920, 30 fps, 64.1s, 48.7 Mo",
-        "audio": "volume moyen -19.1 dB ; ressemblance avec la source 0.16 ; contenu sonore : Une femme parle de crevettes et de son mari fâché.",
-        "visuel": "profil lovekitchen : OK",
-        "contenu": "contenu vu : Préparation de pâtes aux crevettes, tomates cerises, courgettes et citron. | aliments : ['crevettes', 'pates', 'tomates cerises', 'courgettes', 'citron', 'persil', 'ail', 'beurre'] | preparation : True",
-        "outro": "ecart d'empreinte avec l'outro 0/64",
-        "doublon": "sha256 4f435df7868b ; empreinte visuelle : plus proche 1.000"
-      }
-    },
-    "error": "montage automatique (beta) : a valider a la main avant toute sortie, consigne du 2026-09-12"
-  },
-  {
     "id": "85-patesboeuf",
     "url": "https://raw.githubusercontent.com/extraordinarypicturestudio-code/tiktok-media/main/clips-lovekitchen/85-patesboeuf.mp4",
     "caption": "Il dit que personne ne les réussit à la maison. Il a goûté directement dans la poêle 🥩🍝\n\n#rigatoni #boeufcajun #saucecremeuse #parmesan #cuisinemaison #storytime #pourtoi",
@@ -842,6 +819,29 @@
         "contenu": "contenu vu : Preparation d'un mac and cheese au four dans un plat en aluminium | aliments : ['macaroni', 'beurre', 'epices', 'fromage cheddar', 'creme'] | preparation : True",
         "outro": "ecart d'empreinte avec l'outro 0/64",
         "doublon": "sha256 7b29cd2a00a2 ; empreinte visuelle : plus proche 1.000"
+      }
+    },
+    "error": "montage automatique (beta) : a valider a la main avant toute sortie, consigne du 2026-09-12"
+  },
+  {
+    "id": "60-patescrevettes",
+    "url": "https://raw.githubusercontent.com/extraordinarypicturestudio-code/tiktok-media/main/clips-lovekitchen/60-patescrevettes.mp4",
+    "caption": "Mon mari m'avait dit que les crevettes, c'était bon pour les vacances 🍤🍋\n\n#crevettes #patesauxcrevettes #tomatescerises #citronvert #dinerrapide #cuisinemaison #storytime #pourtoi",
+    "status": "on_hold",
+    "controle_visuel": true,
+    "attempts": 0,
+    "verification": {
+      "verdict": "OK",
+      "sha256": "f2a187fd84beb8331786f760548a2dc41e04906e5e523fb8f5b78d218e44d78f",
+      "date": "2026-12-13T23:15:58Z",
+      "outil": "verification_publication.py",
+      "preuves": {
+        "specs": "1080x1920, 30 fps, 65.3s, 49.5 Mo",
+        "audio": "volume moyen -18.3 dB ; ressemblance avec la source 0.19 ; contenu sonore : Une femme parle de crevettes et de sa recette simple.",
+        "visuel": "profil lovekitchen : OK",
+        "contenu": "contenu vu : Preparation de pates aux crevettes, tomates cerises, courgettes, citron et herbes fraiches | aliments : ['crevettes', 'tomates cerises', 'courgettes', 'pates', 'citron', 'persil', 'ail'] | preparation : True",
+        "outro": "ecart d'empreinte avec l'outro 0/64",
+        "doublon": "sha256 f2a187fd84be ; empreinte visuelle : plus proche 1.000"
       }
     },
     "error": "montage automatique (beta) : a valider a la main avant toute sortie, consigne du 2026-09-12"
