@@ -801,29 +801,6 @@
     "error": "montage automatique (beta) : a valider a la main avant toute sortie, consigne du 2026-09-12"
   },
   {
-    "id": "86-macaroni",
-    "url": "https://raw.githubusercontent.com/extraordinarypicturestudio-code/tiktok-media/main/clips-lovekitchen/86-macaroni.mp4",
-    "caption": "Tout le monde a sa recette. La mienne, il s'en moquait gentiment 🧀🔥\n\n#macandcheese #macaroni #cheddargratine #comfortfoodmaison #cuisinemaison #storytime #pourtoi",
-    "status": "on_hold",
-    "controle_visuel": true,
-    "attempts": 0,
-    "verification": {
-      "verdict": "OK",
-      "sha256": "7b29cd2a00a26b66d3bfa68ec83c938bf3cee4af122417199ecd07b055d996ea",
-      "date": "2026-12-12T01:00:52Z",
-      "outil": "verification_publication.py",
-      "preuves": {
-        "specs": "1080x1920, 30 fps, 64.5s, 44.0 Mo",
-        "audio": "volume moyen -19.8 dB ; ressemblance avec la source 0.14 ; contenu sonore : Une femme parle de la recette de macaroni au fromage.",
-        "visuel": "profil lovekitchen : OK",
-        "contenu": "contenu vu : Preparation d'un mac and cheese au four dans un plat en aluminium | aliments : ['macaroni', 'beurre', 'epices', 'fromage cheddar', 'creme'] | preparation : True",
-        "outro": "ecart d'empreinte avec l'outro 0/64",
-        "doublon": "sha256 7b29cd2a00a2 ; empreinte visuelle : plus proche 1.000"
-      }
-    },
-    "error": "montage automatique (beta) : a valider a la main avant toute sortie, consigne du 2026-09-12"
-  },
-  {
     "id": "60-patescrevettes",
     "url": "https://raw.githubusercontent.com/extraordinarypicturestudio-code/tiktok-media/main/clips-lovekitchen/60-patescrevettes.mp4",
     "caption": "Mon mari m'avait dit que les crevettes, c'était bon pour les vacances 🍤🍋\n\n#crevettes #patesauxcrevettes #tomatescerises #citronvert #dinerrapide #cuisinemaison #storytime #pourtoi",
@@ -842,6 +819,29 @@
         "contenu": "contenu vu : Preparation de pates aux crevettes, tomates cerises, courgettes, citron et herbes fraiches | aliments : ['crevettes', 'tomates cerises', 'courgettes', 'pates', 'citron', 'persil', 'ail'] | preparation : True",
         "outro": "ecart d'empreinte avec l'outro 0/64",
         "doublon": "sha256 f2a187fd84be ; empreinte visuelle : plus proche 1.000"
+      }
+    },
+    "error": "montage automatique (beta) : a valider a la main avant toute sortie, consigne du 2026-09-12"
+  },
+  {
+    "id": "86-macaroni",
+    "url": "https://raw.githubusercontent.com/extraordinarypicturestudio-code/tiktok-media/main/clips-lovekitchen/86-macaroni.mp4",
+    "caption": "Tout le monde a sa recette. La mienne, il s'en moquait gentiment 🧀🔥\n\n#macandcheese #macaroni #cheddargratine #comfortfoodmaison #cuisinemaison #storytime #pourtoi",
+    "status": "on_hold",
+    "controle_visuel": true,
+    "attempts": 0,
+    "verification": {
+      "verdict": "OK",
+      "sha256": "4853aa99699f838ff9caf2949caac826d1a084e1f64f8167af56c40580a2450e",
+      "date": "2026-12-15T04:09:34Z",
+      "outil": "verification_publication.py",
+      "preuves": {
+        "specs": "1080x1920, 30 fps, 64.4s, 43.8 Mo",
+        "audio": "volume moyen -19.2 dB ; ressemblance avec la source 0.17 ; contenu sonore : Une femme parle de sa recette de macaronis au four.",
+        "visuel": "profil lovekitchen : OK",
+        "contenu": "contenu vu : Preparation d'un mac and cheese avec du cheddar gratine dans un plat en aluminium | aliments : ['macaroni', 'beurre', 'epices', 'fromage cheddar rape', 'creme ou lait'] | preparation : True",
+        "outro": "ecart d'empreinte avec l'outro 0/64",
+        "doublon": "sha256 4853aa99699f ; empreinte visuelle : plus proche 1.000"
       }
     },
     "error": "montage automatique (beta) : a valider a la main avant toute sortie, consigne du 2026-09-12"
