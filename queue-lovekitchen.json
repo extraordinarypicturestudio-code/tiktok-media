@@ -294,30 +294,6 @@
     "publishedAt": "2026-09-11T08:12:09.292Z"
   },
   {
-    "id": "62-poissonbeurrecitron",
-    "url": "https://raw.githubusercontent.com/extraordinarypicturestudio-code/tiktok-media/main/clips-lovekitchen/62-poissonbeurrecitron.mp4",
-    "caption": "Mon mari m'avait dit que le poisson, ça n'avait jamais rempli personne 🐟🍋\n\n#poisson #beurrecitron #haricotsverts #lentilles #tomatescerises #cuisinemaison #storytime #pourtoi",
-    "status": "on_hold",
-    "controle_visuel": true,
-    "attempts": 0,
-    "verification": {
-      "verdict": "OK",
-      "sha256": "c276561a48df4e5930e71c1ddbf2772e696bebca165fbc295237a8ab50deef24",
-      "date": "2026-09-10T11:42:47Z",
-      "outil": "verification_publication.py",
-      "preuves": {
-        "specs": "1080x1920, 30 fps, 66.5s, 46.5 Mo",
-        "audio": "volume moyen -19.0 dB ; ressemblance avec la source 0.22 ; contenu sonore : Une femme raconte une recette de poisson avec des légumes.",
-        "visuel": "profil lovekitchen : OK",
-        "contenu": "contenu vu : Une femme cuisine du poisson, des haricots verts et des tomates cerises tout en racontant une anecdote. | aliments : ['poisson', 'haricots verts', 'tomates cerises', 'citron', 'beurre', 'lentilles'] | preparation : True",
-        "outro": "ecart d'empreinte avec l'outro 0/64",
-        "doublon": "sha256 c276561a48df ; empreinte visuelle : plus proche 0.427"
-      }
-    },
-    "vignette_auto": true,
-    "error": "voix : perd 32 % de son intonation entre le debut et la fin (temoins 756K/256K/145K : -4/+34/-17 %). A revoicer."
-  },
-  {
     "id": "63-escalopepanee",
     "url": "https://raw.githubusercontent.com/extraordinarypicturestudio-code/tiktok-media/main/clips-lovekitchen/63-escalopepanee.mp4",
     "caption": "Il est rentré vidé, il ne voulait parler à personne. Il a fini par lécher la fourchette 🍗🌿\n\n#escalopepanee #schnitzel #asperges #jeudisoir #cuisinemaison #storytime #couplegoals #pourtoi",
@@ -832,16 +808,39 @@
     "attempts": 0,
     "verification": {
       "verdict": "OK",
-      "sha256": "f75b40702bc9f0165d6e7f1b4f10b5ed1b42c7ac5a635050900d3fe91160f767",
-      "date": "2026-12-17T14:46:55Z",
+      "sha256": "dd05c565da0461c91cf10c6be1726eff39e6e192c0b2b45029fcd9e5b85b5616",
+      "date": "2026-12-18T14:30:00Z",
       "outil": "verification_publication.py",
       "preuves": {
-        "specs": "1080x1920, 30 fps, 67.0s, 45.4 Mo",
-        "audio": "volume moyen -19.4 dB ; ressemblance avec la source 0.14 ; contenu sonore : Une femme parle de sa recette de mac and cheese.",
+        "specs": "1080x1920, 30 fps, 67.5s, 45.7 Mo",
+        "audio": "volume moyen -19.6 dB ; ressemblance avec la source 0.16 ; contenu sonore : Une personne parle de sa recette de macaronis au four.",
         "visuel": "profil lovekitchen : OK",
-        "contenu": "contenu vu : Preparation d'un mac and cheese dans une cuisine. | aliments : ['pates', 'fromage', 'beurre', 'lait', 'epices'] | preparation : True",
+        "contenu": "contenu vu : Preparation d'un gratin de macaroni au fromage (mac and cheese) avec ajout de beurre, epices, creme et fromage. | aliments : ['pates', 'macaroni', 'fromage', 'beurre', 'creme'] | preparation : True",
         "outro": "ecart d'empreinte avec l'outro 0/64",
-        "doublon": "sha256 f75b40702bc9 ; empreinte visuelle : plus proche 1.000"
+        "doublon": "sha256 dd05c565da04 ; empreinte visuelle : plus proche 1.000"
+      }
+    },
+    "error": "montage automatique (beta) : a valider a la main avant toute sortie, consigne du 2026-09-12"
+  },
+  {
+    "id": "62-poissonbeurrecitron",
+    "url": "https://raw.githubusercontent.com/extraordinarypicturestudio-code/tiktok-media/main/clips-lovekitchen/62-poissonbeurrecitron.mp4",
+    "caption": "Mon mari m'avait dit que le poisson, ça n'avait jamais rempli personne 🐟🍋\n\n#poisson #beurrecitron #haricotsverts #lentilles #tomatescerises #cuisinemaison #storytime #pourtoi",
+    "status": "on_hold",
+    "controle_visuel": true,
+    "attempts": 0,
+    "verification": {
+      "verdict": "OK",
+      "sha256": "aab8a926c9ef52d1e1f3a9c4b4b4f5327552ca0cce4c613bfd7981269f69835d",
+      "date": "2026-12-18T14:45:17Z",
+      "outil": "verification_publication.py",
+      "preuves": {
+        "specs": "1080x1920, 30 fps, 63.6s, 44.8 Mo",
+        "audio": "volume moyen -19.4 dB ; ressemblance avec la source 0.18 ; contenu sonore : Recette de cuisine avec voix off et musique de fond.",
+        "visuel": "profil lovekitchen : OK",
+        "contenu": "contenu vu : Preparation d'un plat de poisson blanc avec haricots verts, tomates cerises et sauce au beurre citronne. | aliments : ['poisson', 'haricots verts', 'tomates cerises', 'citron', 'beurre', 'lentilles', 'olives'] | preparation : True",
+        "outro": "ecart d'empreinte avec l'outro 0/64",
+        "doublon": "sha256 aab8a926c9ef ; empreinte visuelle : plus proche 1.000"
       }
     },
     "error": "montage automatique (beta) : a valider a la main avant toute sortie, consigne du 2026-09-12"
