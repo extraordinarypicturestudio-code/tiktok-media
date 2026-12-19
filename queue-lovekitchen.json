@@ -320,30 +320,6 @@
     "publishedAt": "2026-09-13T19:31:45.105Z"
   },
   {
-    "id": "64-wrapboulettes",
-    "url": "https://raw.githubusercontent.com/extraordinarypicturestudio-code/tiktok-media/main/clips-lovekitchen/64-wrapboulettes.mp4",
-    "caption": "Mon mari m'avait dit qu'on ne pouvait pas faire un wrap sans galette toute prête 🥙🔥\n \n#wrapmaison #boulettes #galettedepommesdeterre #soirmatch #cuisinemaison #storytime #couplegoals #pourtoi",
-    "status": "on_hold",
-    "controle_visuel": true,
-    "attempts": 0,
-    "verification": {
-      "verdict": "OK",
-      "sha256": "4413b2a9b2485d138c62739a1237a770353ec0a78db09d4d1ff1e81015402610",
-      "date": "2026-09-10T18:25:03Z",
-      "outil": "verification_publication.py",
-      "preuves": {
-        "specs": "1080x1920, 30 fps, 69.7s, 48.0 Mo",
-        "audio": "volume moyen -18.1 dB ; ressemblance avec la source 0.26 ; contenu sonore : Une femme parle de galettes de sarrasin et viande.",
-        "visuel": "profil lovekitchen : OK",
-        "contenu": "contenu vu : Preparation d'une recette de wrap maison avec une galette de pommes de terre et des boulettes de viande. | aliments : ['viande hachee', 'pommes de terre', 'fromage', 'tomates cerises', 'herbes', 'oignons', 'poivrons', 'sauce'] | preparation : True",
-        "outro": "ecart d'empreinte avec l'outro 0/64",
-        "doublon": "sha256 4413b2a9b248 ; empreinte visuelle : plus proche 0.397"
-      }
-    },
-    "vignette_auto": true,
-    "error": "voix : perd 44 % de son intonation entre le debut et la fin (temoins 756K/256K/145K : -4/+34/-17 %). A revoicer."
-  },
-  {
     "id": "65-saumonlaque",
     "url": "https://raw.githubusercontent.com/extraordinarypicturestudio-code/tiktok-media/main/clips-lovekitchen/65-saumonlaque.mp4",
     "caption": "Quatre jours de déplacement, aucune faim en arrivant. Il a fini son assiette 🐟🍯\n\n#saumonlaque #saumon #miel #asperges #rizblanc #cuisinemaison #storytime #couplegoals #pourtoi",
@@ -841,6 +817,29 @@
         "contenu": "contenu vu : Preparation d'un plat de poisson blanc avec haricots verts, tomates cerises et sauce au beurre citronne. | aliments : ['poisson', 'haricots verts', 'tomates cerises', 'citron', 'beurre', 'lentilles', 'olives'] | preparation : True",
         "outro": "ecart d'empreinte avec l'outro 0/64",
         "doublon": "sha256 aab8a926c9ef ; empreinte visuelle : plus proche 1.000"
+      }
+    },
+    "error": "montage automatique (beta) : a valider a la main avant toute sortie, consigne du 2026-09-12"
+  },
+  {
+    "id": "64-wrapboulettes",
+    "url": "https://raw.githubusercontent.com/extraordinarypicturestudio-code/tiktok-media/main/clips-lovekitchen/64-wrapboulettes.mp4",
+    "caption": "Mon mari m'avait dit qu'on ne pouvait pas faire un wrap sans galette toute prête 🥙🔥\n \n#wrapmaison #boulettes #galettedepommesdeterre #soirmatch #cuisinemaison #storytime #couplegoals #pourtoi",
+    "status": "on_hold",
+    "controle_visuel": true,
+    "attempts": 0,
+    "verification": {
+      "verdict": "OK",
+      "sha256": "143cffb457fd9860456a21581a78995db5ab6aadce24ec51b7feb47b4bd3ce42",
+      "date": "2026-12-19T13:58:04Z",
+      "outil": "verification_publication.py",
+      "preuves": {
+        "specs": "1080x1920, 30 fps, 63.9s, 44.6 Mo",
+        "audio": "volume moyen -18.8 dB ; ressemblance avec la source 0.18 ; contenu sonore : Une femme parle de la preparation de galettes et de boulettes.",
+        "visuel": "profil lovekitchen : OK",
+        "contenu": "contenu vu : Preparation d'un wrap maison avec des boulettes de viande et une galette de pommes de terre | aliments : ['viande hachee', 'oignons', 'epices', 'pommes de terre', 'fromage', 'tomates cerises', 'salade', 'boulettes'] | preparation : True",
+        "outro": "ecart d'empreinte avec l'outro 0/64",
+        "doublon": "sha256 143cffb457fd ; empreinte visuelle : plus proche 1.000"
       }
     },
     "error": "montage automatique (beta) : a valider a la main avant toute sortie, consigne du 2026-09-12"
