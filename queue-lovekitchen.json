@@ -776,29 +776,6 @@
     "error": "montage automatique (beta) : a valider a la main avant toute sortie, consigne du 2026-09-12"
   },
   {
-    "id": "86-macaroni",
-    "url": "https://raw.githubusercontent.com/extraordinarypicturestudio-code/tiktok-media/main/clips-lovekitchen/86-macaroni.mp4",
-    "caption": "Tout le monde a sa recette. La mienne, il s'en moquait gentiment 🧀🔥\n\n#macandcheese #macaroni #cheddargratine #comfortfoodmaison #cuisinemaison #storytime #pourtoi",
-    "status": "on_hold",
-    "controle_visuel": true,
-    "attempts": 0,
-    "verification": {
-      "verdict": "OK",
-      "sha256": "dd05c565da0461c91cf10c6be1726eff39e6e192c0b2b45029fcd9e5b85b5616",
-      "date": "2026-12-18T14:30:00Z",
-      "outil": "verification_publication.py",
-      "preuves": {
-        "specs": "1080x1920, 30 fps, 67.5s, 45.7 Mo",
-        "audio": "volume moyen -19.6 dB ; ressemblance avec la source 0.16 ; contenu sonore : Une personne parle de sa recette de macaronis au four.",
-        "visuel": "profil lovekitchen : OK",
-        "contenu": "contenu vu : Preparation d'un gratin de macaroni au fromage (mac and cheese) avec ajout de beurre, epices, creme et fromage. | aliments : ['pates', 'macaroni', 'fromage', 'beurre', 'creme'] | preparation : True",
-        "outro": "ecart d'empreinte avec l'outro 0/64",
-        "doublon": "sha256 dd05c565da04 ; empreinte visuelle : plus proche 1.000"
-      }
-    },
-    "error": "montage automatique (beta) : a valider a la main avant toute sortie, consigne du 2026-09-12"
-  },
-  {
     "id": "62-poissonbeurrecitron",
     "url": "https://raw.githubusercontent.com/extraordinarypicturestudio-code/tiktok-media/main/clips-lovekitchen/62-poissonbeurrecitron.mp4",
     "caption": "Mon mari m'avait dit que le poisson, ça n'avait jamais rempli personne 🐟🍋\n\n#poisson #beurrecitron #haricotsverts #lentilles #tomatescerises #cuisinemaison #storytime #pourtoi",
