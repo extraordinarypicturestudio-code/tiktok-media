@@ -820,5 +820,29 @@
       }
     },
     "error": "montage automatique (beta) : a valider a la main avant toute sortie, consigne du 2026-09-12"
+  },
+  {
+    "id": "86-macaroni",
+    "url": "https://raw.githubusercontent.com/extraordinarypicturestudio-code/tiktok-media/main/clips-lovekitchen/86-macaroni.mp4",
+    "caption": "Tout le monde a sa recette. La mienne, il s'en moquait gentiment 🧀🔥\n\n#macandcheese #macaroni #cheddargratine #comfortfoodmaison #cuisinemaison #storytime #pourtoi",
+    "status": "on_hold",
+    "controle_visuel": true,
+    "attempts": 0,
+    "verification": {
+      "verdict": "OK",
+      "sha256": "27a71a4d917edbde0d54f1ed1405d2b5863168e2d64c350c1fe832ce1968bf9a",
+      "date": "2026-12-21T17:17:35Z",
+      "outil": "verification_publication.py",
+      "preuves": {
+        "specs": "1080x1920, 30 fps, 66.2s, 45.0 Mo",
+        "audio": "volume moyen -19.7 dB ; ressemblance avec la source 0.17 ; contenu sonore : Récit d'une recette de cuisine réconfortante de macaroni.",
+        "visuel": "profil lovekitchen : OK",
+        "contenu": "contenu vu : Preparation de mac and cheese avec cuisson des pates, ajout de beurre, d epices, de creme et de beaucoup de fromage. | aliments : ['macaroni', 'beurre', 'epices', 'creme', 'fromage'] | preparation : True",
+        "outro": "ecart d'empreinte avec l'outro 0/64",
+        "doublon": "sha256 27a71a4d917e ; empreinte visuelle : plus proche 1.000"
+      }
+    },
+    "error": "montage automatique (beta) : a valider a la main avant toute sortie, consigne du 2026-09-12",
+    "maj": "2026-12-21T17:28:31Z"
   }
 ]
