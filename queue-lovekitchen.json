@@ -730,29 +730,6 @@
     "publishedAt": "2026-09-21T19:31:31.696Z"
   },
   {
-    "id": "85-patesboeuf",
-    "url": "https://raw.githubusercontent.com/extraordinarypicturestudio-code/tiktok-media/main/clips-lovekitchen/85-patesboeuf.mp4",
-    "caption": "Il dit que personne ne les réussit à la maison. Il a goûté directement dans la poêle 🥩🍝\n\n#rigatoni #boeufcajun #saucecremeuse #parmesan #cuisinemaison #storytime #pourtoi",
-    "status": "on_hold",
-    "controle_visuel": true,
-    "attempts": 0,
-    "verification": {
-      "verdict": "OK",
-      "sha256": "28afaf51e108a08e526b554d79338e80dd2fa2959d0d6d714e624c6ae26ba471",
-      "date": "2026-12-12T00:53:18Z",
-      "outil": "verification_publication.py",
-      "preuves": {
-        "specs": "1080x1920, 30 fps, 68.2s, 46.0 Mo",
-        "audio": "volume moyen -19.5 dB ; ressemblance avec la source 0.14 ; contenu sonore : Une femme parle de la preparation d un plat de bœuf.",
-        "visuel": "profil lovekitchen : OK",
-        "contenu": "contenu vu : Preparation de rigatoni au bœuf cajun et sauce cremeuse dans une poele. | aliments : ['pates', 'rigatoni', 'viande de bœuf', 'epices', 'creme', 'parmesan', 'persil'] | preparation : True",
-        "outro": "ecart d'empreinte avec l'outro 0/64",
-        "doublon": "sha256 28afaf51e108 ; empreinte visuelle : plus proche 1.000"
-      }
-    },
-    "error": "montage automatique (beta) : a valider a la main avant toute sortie, consigne du 2026-09-12"
-  },
-  {
     "id": "60-patescrevettes",
     "url": "https://raw.githubusercontent.com/extraordinarypicturestudio-code/tiktok-media/main/clips-lovekitchen/60-patescrevettes.mp4",
     "caption": "Mon mari m'avait dit que les crevettes, c'était bon pour les vacances 🍤🍋\n\n#crevettes #patesauxcrevettes #tomatescerises #citronvert #dinerrapide #cuisinemaison #storytime #pourtoi",
@@ -822,6 +799,29 @@
     "error": "montage automatique (beta) : a valider a la main avant toute sortie, consigne du 2026-09-12"
   },
   {
+    "id": "85-patesboeuf",
+    "url": "https://raw.githubusercontent.com/extraordinarypicturestudio-code/tiktok-media/main/clips-lovekitchen/85-patesboeuf.mp4",
+    "caption": "Il dit que personne ne les réussit à la maison. Il a goûté directement dans la poêle 🥩🍝\n\n#rigatoni #boeufcajun #saucecremeuse #parmesan #cuisinemaison #storytime #pourtoi",
+    "status": "on_hold",
+    "controle_visuel": true,
+    "attempts": 0,
+    "verification": {
+      "verdict": "OK",
+      "sha256": "9d138e989d02862e93dd6d86dd55c0846660ecd08b8f6e6721c25f35a1492b9b",
+      "date": "2026-12-25T15:09:50Z",
+      "outil": "verification_publication.py",
+      "preuves": {
+        "specs": "1080x1920, 30 fps, 66.6s, 45.3 Mo",
+        "audio": "volume moyen -19.0 dB ; ressemblance avec la source 0.17 ; contenu sonore : Une femme parle de la facon de cuisiner les pates.",
+        "visuel": "profil lovekitchen : OK",
+        "contenu": "contenu vu : Preparation de rigatoni au boeuf avec une sauce creee et du parmesan. | aliments : ['boeuf', 'pâtes rigatoni', 'epices', 'creme', 'parmesan'] | preparation : True",
+        "outro": "ecart d'empreinte avec l'outro 0/64",
+        "doublon": "sha256 9d138e989d02 ; empreinte visuelle : plus proche 1.000"
+      }
+    },
+    "error": "montage automatique (beta) : a valider a la main avant toute sortie, consigne du 2026-09-12"
+  },
+  {
     "id": "86-macaroni",
     "url": "https://raw.githubusercontent.com/extraordinarypicturestudio-code/tiktok-media/main/clips-lovekitchen/86-macaroni.mp4",
     "caption": "Tout le monde a sa recette. La mienne, il s'en moquait gentiment 🧀🔥\n\n#macandcheese #macaroni #cheddargratine #comfortfoodmaison #cuisinemaison #storytime #pourtoi",
@@ -830,16 +830,16 @@
     "attempts": 0,
     "verification": {
       "verdict": "OK",
-      "sha256": "7ba7cdff6ae247db9fb269cea49b7f201410bc771c5110901b81e04f7f775403",
-      "date": "2026-12-24T15:13:30Z",
+      "sha256": "007ad5b38f064949e11697f1f8c21fa840a62539cbade3596a7087c5fedb0628",
+      "date": "2026-12-25T15:14:22Z",
       "outil": "verification_publication.py",
       "preuves": {
-        "specs": "1080x1920, 30 fps, 66.8s, 45.0 Mo",
-        "audio": "volume moyen -19.6 dB ; ressemblance avec la source 0.16 ; contenu sonore : Une femme parle de sa recette de mac and cheese.",
+        "specs": "1080x1920, 30 fps, 67.0s, 45.5 Mo",
+        "audio": "volume moyen -19.3 dB ; ressemblance avec la source 0.22 ; contenu sonore : Une femme parle de sa recette de macaronis au four.",
         "visuel": "profil lovekitchen : OK",
-        "contenu": "contenu vu : Preparation d'un mac and cheese dans un plat en aluminium | aliments : ['macaroni', 'beurre', 'epices', 'creme', 'fromage rape', 'cheddar'] | preparation : True",
+        "contenu": "contenu vu : Préparation d'un mac and cheese avec cuisson des pâtes, ajout de beurre, épices, lait et beaucoup de fromage. | aliments : ['macaroni', 'beurre', 'paprika', 'sel', 'lait', 'fromage cheddar'] | preparation : True",
         "outro": "ecart d'empreinte avec l'outro 0/64",
-        "doublon": "sha256 7ba7cdff6ae2 ; empreinte visuelle : plus proche 1.000"
+        "doublon": "sha256 007ad5b38f06 ; empreinte visuelle : plus proche 1.000"
       }
     },
     "error": "montage automatique (beta) : a valider a la main avant toute sortie, consigne du 2026-09-12"
