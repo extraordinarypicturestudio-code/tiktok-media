@@ -830,16 +830,16 @@
     "attempts": 0,
     "verification": {
       "verdict": "OK",
-      "sha256": "70db6ba5ce8c9ea7772aa2ac481327519607faa96429f2f50f46189196945113",
-      "date": "2026-12-28T18:15:39Z",
+      "sha256": "ea102d371bb4f07e8257e6506c42baf6a417872769bd9873785b8fab8b85cb57",
+      "date": "2026-12-31T15:49:27Z",
       "outil": "verification_publication.py",
       "preuves": {
-        "specs": "1080x1920, 30 fps, 66.4s, 45.1 Mo",
-        "audio": "volume moyen -19.8 dB ; ressemblance avec la source 0.17 ; contenu sonore : Une femme parle de la recette de mac and cheese",
+        "specs": "1080x1920, 30 fps, 69.2s, 46.6 Mo",
+        "audio": "volume moyen -19.9 dB ; ressemblance avec la source 0.15 ; contenu sonore : Une personne parle d'une recette de macaronis au four.",
         "visuel": "profil lovekitchen : OK",
-        "contenu": "contenu vu : Preparation d'un mac and cheese avec ajout de pates, epices, beurre, creme et beaucoup de fromage | aliments : ['pates', 'macaroni', 'fromage', 'cheddar', 'beurre', 'creme'] | preparation : True",
+        "contenu": "contenu vu : Préparation d'un mac and cheese gratiné avec cuisson des pâtes, ajout de beurre, épices, crème et beaucoup de fromage. | aliments : ['macaroni', 'beurre', 'paprika', 'crème', 'fromage cheddar'] | preparation : True",
         "outro": "ecart d'empreinte avec l'outro 0/64",
-        "doublon": "sha256 70db6ba5ce8c ; empreinte visuelle : plus proche 1.000"
+        "doublon": "sha256 ea102d371bb4 ; empreinte visuelle : plus proche 1.000"
       }
     },
     "error": "montage automatique (beta) : a valider a la main avant toute sortie, consigne du 2026-09-12"
